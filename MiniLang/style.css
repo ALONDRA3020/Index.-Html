@@ -1,0 +1,38 @@
+body{
+    background-color:aqua; 
+    padding: 25px;
+}
+
+.titulo{
+    color: blue;
+}
+.btn{
+    background-color: aquamarine;
+    padding: 25px;
+
+}
+.x{
+    font-weight:600;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px;
+    padding:22px;
+    max-width:720px;
+    width: 100px;
+}
+.y{
+    font-weight:600;
+    border-radius: 12px;
+    box-shadow: 0 12px 26px;
+    padding:22px;
+    max-width:740px;
+    width: 100px;
+}
+.resultado{
+    font-weight:600;
+    border-radius: 12px;
+    box-shadow: 0 14px 28px;
+    padding:22px;
+    max-width:720px;
+    width: 100px;
+}
+
